@@ -1,1 +1,2 @@
 Saya sedang belajar menggunakan Git dan GitHub.
+Saya berhasil mengirim file ke GitHub.
